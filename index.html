@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduKids</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header>
+    <div class="logo">
+      <h1>EduKids</h1>
+    </div>
+    <nav class="tab-menu">
+      <button class="tab-button active" onclick="openTab('home')">Início</button>
+      <button class="tab-button" onclick="openTab('planos')">Planos</button>
+      <button class="tab-button" onclick="openTab('sobre')">Sobre</button>
+      <button class="tab-button" onclick="openTab('contato')">Contato</button>
+    </nav>
+  </header>
+
+  <!-- Abas -->
+  <section id="home" class="tab-content" style="display:block;">
+    <div class="hero">
+      <div class="hero-content">
+        <h2>O futuro da Educação</h2>
+        <p>Descubra atividades educativas personalizadas para crianças.</p>
+        <a href="#planos" class="cta-button">Escolha seu plano</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Planos -->
+  <section id="planos" class="tab-content">
+    <div class="wrap">
+      <h1>EduKids - Planos Educativos</h1>
+      <p class="lead">Escolha o plano de atividades que mais combina com a fase do seu filho.</p>
+
+      <div class="grid">
+
+        <!-- Gratuito -->
+        <div class="card">
+          <div>
+            <div class="title">7 dias grátis</div>
+            <div class="price"><span>Gratuito</span></div>
+            <div class="desc">Teste gratuito do EduKids por 7 dias, com acesso completo às atividades iniciais.</div>
+            <a class="cta primary" href="#">Assinar agora</a>
+          </div>
+          <div class="card-footer">
+            <div class="pill">Perfeito para começar</div>
+          </div>
+        </div>
+
+        <!-- 1 Mês -->
+        <div class="card popular">
+          <div class="badge">Mais escolhido</div>
+          <div>
+            <div class="title">Plano Mensal</div>
+            <div class="price"><span>R$ 30</span><small>/ mês</small></div>
+            <div class="desc">Conteúdo educativo completo para 1 mês de aprendizado divertido e interativo.</div>
+            <a class="cta dark" href="#">Assinar agora</a>
+          </div>
+          <div class="card-footer">
+            <div class="pill">1 mês de atividades</div>
+          </div>
+        </div>
+
+        <!-- 1 Ano -->
+        <div class="card">
+          <div>
+            <div class="title">Plano Anual</div>
+            <div class="price"><span>R$ 265</span><small>/ ano</small></div>
+            <div class="desc">Acesso completo por 1 ano, com todas as atividades e suporte pedagógico incluso.</div>
+            <a class="cta primary" href="#">Assinar agora</a>
+          </div>
+          <div class="card-footer">
+            <div class="pill">1 ano de aprendizado</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre" class="tab-content">
+    <h2>Sobre o EduKids</h2>
+    <p>O EduKids é um aplicativo educativo desenvolvido para crianças. Nossa missão é transformar aprendizado em diversão, estimulando criatividade, raciocínio lógico e habilidades sociais através de jogos, quizzes e atividades práticas.</p>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="tab-content">
+    <h2>Entre em contato</h2>
+    <form>
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" required>
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" required>
+      <label for="mensagem">Mensagem:</label>
+      <textarea id="mensagem" required></textarea>
+      <button type="submit" class="cta-button">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 EduKids. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
